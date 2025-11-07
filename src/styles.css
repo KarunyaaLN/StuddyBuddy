@@ -1,0 +1,398 @@
+/* Background gradient for the entire dashboard */
+.dashboard-container {
+  min-height: 100vh;
+  padding-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #d946ef 0%, #38bdf8 50%, #facc15 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Wrapper for main content */
+.dashboard-content {
+  width: 100%;
+  max-width: 720px;
+  padding: 0 1rem;
+}
+
+/* Glassmorphism card style */
+.glass-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 24px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Header card with flex */
+.header-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+/* Heading style */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #151516;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+  margin: 0;
+}
+
+/* Welcome text */
+.welcome-text {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 0.25rem;
+}
+
+/* Highlighted username */
+.username {
+  color: #0369a1;
+  font-weight: 700;
+}
+
+/* Button base */
+.button {
+  border-radius: 9999px;
+  font-weight: 700;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+  transition: all 0.3s ease;
+}
+
+/* Profile button gradient */
+.button-profile {
+  background: linear-gradient(45deg, #22d3ee, #a21caf);
+  color: white;
+  margin-right: 1rem;
+}
+
+.button-profile:hover {
+  background: linear-gradient(45deg, #a21caf, #22d3ee);
+  box-shadow: 0 6px 18px rgba(162, 28, 175, 0.7);
+}
+
+/* Logout button style */
+.button-logout {
+  background-color: #ef4444;
+  color: white;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.5);
+}
+
+.button-logout:hover {
+  background-color: #dc2626;
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.7);
+}
+
+/* Message notification */
+.message {
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.message-error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.message-success {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+/* Forms container flex */
+.forms-row {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .forms-row {
+    flex-direction: row;
+  }
+}
+
+/* Form Card */
+.form-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #1e293b;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="date"],
+input[type="time"] {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  border: none;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  outline: none;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus {
+  box-shadow: 0 0 5px 3px #6366f1;
+}
+
+/* Submit Buttons */
+.form-submit-button {
+  margin-top: 0.25rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 24px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(60deg, #6366f1, #ec4899);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(99, 102, 241, 0.5);
+  transition: background 0.3s ease;
+}
+
+.form-submit-button:hover {
+  background: linear-gradient(60deg, #ec4899, #6366f1);
+  box-shadow: 0 12px 25px rgba(236, 72, 153, 0.7);
+}
+
+/* Groups list container */
+.groups-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Single group card */
+.group-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.75rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(17px);
+  border-left: 8px solid #7c3aed; /* Can be dynamic */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  transition: background 0.3s ease;
+}
+
+.group-card:hover {
+  background: linear-gradient(135deg, #f472b6, #60a5fa);
+  color: white;
+  cursor: pointer;
+}
+
+.group-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  border: 3px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 10px rgba(124, 58, 237, 0.5);
+}
+
+/* Group info */
+.group-info {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.group-name {
+  font-weight: 700;
+  font-size: 1.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.group-id {
+  font-size: 0.75rem;
+  color: #334155;
+}
+
+/* Action buttons for calendar and chat */
+.action-btn {
+  border: none;
+  font-size: 1.5rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background: linear-gradient(45deg, #fcd34d, #3b82f6);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(252, 211, 77, 0.6);
+  margin-left: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.action-btn:hover {
+  background: linear-gradient(45deg, #a855f7, #14b8a6);
+  box-shadow: 0 6px 20px rgba(168, 85, 247, 0.7);
+}
+/* Chat message alignment */
+.chat-message {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.chat-message.self {
+  justify-content: flex-end;
+}
+
+.chat-message.other {
+  justify-content: flex-start;
+}
+
+/* Avatar */
+.chat-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Bubble */
+.chat-bubble {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  max-width: 70%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background: #e2e8f0;
+}
+
+.chat-message.self .chat-bubble {
+  background: #3b82f6;
+  color: white;
+}
+/* General App padding and background if needed */
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d8b4fe 0%, #38bdf8 50%, #facc15 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Home Welcome Card */
+.home-card {
+  background: rgba(255,255,255,0.7);
+  border-radius: 24px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  max-width: 420px;
+  width: 100%;
+  margin-top: 4rem;
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Home Header */
+.home-card h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #6d28d9;
+  text-shadow: 0 2px 8px rgba(111, 114, 185, 0.07);
+  margin-bottom: 0.7rem;
+  text-align: center;
+}
+
+/* Welcome message */
+.home-card p {
+  font-size: 1.12rem;
+  color: #334155;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Styled link list */
+.home-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.home-links li {
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+/* Button-like links */
+.link-btn {
+  background: linear-gradient(60deg, #3b82f6, #6366f1);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.65rem 2rem;
+  margin: 0.25rem 0;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.22);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.link-btn:hover,
+.link-btn:focus {
+  background: linear-gradient(60deg, #6366f1, #3b82f6);
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Underlined links for contrast */
+.home-link-plain {
+  color: #2563eb;
+  text-decoration: underline;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+.home-link-plain:hover {
+  color: #b91c1c;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .home-card {
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+  .home-card h1 {
+    font-size: 1.2rem;
+  }
+}
+
+

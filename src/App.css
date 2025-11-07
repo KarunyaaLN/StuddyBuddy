@@ -1,0 +1,135 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Centered container for all pages */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+/* Forms */
+form {
+  margin-top: 20px;
+}
+
+input, button, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Success & Error messages */
+.success {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Groups list */
+.group-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.group-list li {
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #ecf0f1;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Chat box */
+.chat-box {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px;
+  height: 400px;
+  overflow-y: auto;
+  background: #fafafa;
+}
+
+.chat-message {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.chat-message.self {
+  background: #3498db;
+  color: #fff;
+  text-align: right;
+}
+
+.chat-message.other {
+  background: #e1e1e1;
+  text-align: left;
+}
+
+/* Calendar Sessions */
+.session-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.session-list li {
+  padding: 10px;
+  background: #ecf0f1;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
